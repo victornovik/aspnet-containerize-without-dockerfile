@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="aspnet-containerize-without-dockerfile.csproj" />
+  <Project Path="HelloDocker.Telemetry/HelloDocker.Telemetry.csproj" />
+</Solution>
